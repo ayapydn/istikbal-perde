@@ -105,11 +105,20 @@ nav a:hover{opacity:1;color:var(--altin)}
 .hakkinda{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
 .hakkinda .foto{position:relative}
 .hakkinda .foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.hakkinda .foto::before{content:"";position:absolute;inset:1.4rem -1.4rem -1.4rem 1.4rem;border:1px solid var(--altin2);z-index:-0;pointer-events:none}
+.hakkinda .foto::before{content:"";position:absolute;inset:1.4rem -1.4rem 1.6rem 1.4rem;border:1px solid var(--altin2);z-index:-0;pointer-events:none}
 .hakkinda p{color:#d9ccbd;margin-bottom:1rem}
-.hakkinda .logo{width:200px;margin-bottom:1.5rem}
 .hakkinda .ust-yazi{color:var(--altin)}
-.imza{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--altin);margin-top:1.5rem}
+.hakkinda h2 em{color:var(--altin);font-style:italic}
+.hakkinda .vurgu{font-family:var(--serif);font-size:1.45rem;line-height:1.45;color:var(--krem);border-left:2px solid var(--altin);padding-left:1.2rem;margin:1.4rem 0 1.6rem}
+.hakkinda .foto{padding-bottom:3rem}
+.hakkinda .foto .kucuk{position:absolute;width:42%;aspect-ratio:3/4;right:-1.5rem;bottom:0;border:6px solid var(--koyu);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.rozet{position:absolute;left:-1rem;top:2rem;background:var(--altin);color:var(--koyu2);padding:1rem 1.3rem;display:flex;align-items:center;gap:.8rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;line-height:1.4;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.rozet img{height:40px;width:auto;filter:brightness(.25)}
+.degerler{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(210,168,114,.25);border:1px solid rgba(210,168,114,.25);margin-top:2rem}
+.degerler div{background:var(--koyu);padding:1.2rem 1.3rem}
+.degerler b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:500;color:var(--altin)}
+.degerler span{font-size:.88rem;color:#bfae9c}
+@media (max-width:560px){.degerler{grid-template-columns:1fr}.hakkinda .foto .kucuk{right:-.5rem}.rozet{left:-.3rem}}
 
 /* İLETİŞİM */
 .iletisim{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;margin-top:3rem}
@@ -259,14 +268,27 @@ footer a:hover{color:var(--altin)}
 
 <section id="hakkimizda">
   <div class="kap hakkinda">
-    <div class="foto belir"><img src="gorseller/fon-fildisi-dalga.jpg" alt="Fildişi dalga pileli perde" loading="lazy"></div>
+    <div class="foto belir">
+      <img src="gorseller/fon-fildisi-dalga.jpg" alt="Fildişi dalga pileli perde" loading="lazy">
+      <img class="kucuk" src="gorseller/roma-bej-uclu.jpg" alt="Bej Roma perdeler" loading="lazy">
+      <div class="rozet"><img src="assets/monogram.png" alt=""><span>Göktürk'te<br>mağaza & atölye</span></div>
+    </div>
     <div class="belir">
-      <img class="logo" src="assets/logo-tam.png" alt="İstikbal Perde logosu">
       <span class="ust-yazi">Hakkımızda</span>
-      <h2>Eviniz için,<br>ölçüsüne göre</h2>
-      <p>İstikbal Perde olarak Göktürk'teki mağazamızda müşterilerimizi ağırlıyor, perdelerini kendi atölyemizde üretiyoruz.</p>
-      <p>Her pencere farklıdır. Bu yüzden ölçüyü yerinde alıyor, kumaşı ve sistemi mekâna göre öneriyor, montajı da kendi ekibimizle yapıyoruz.</p>
-      <p class="imza">Gül Bal Bilgin</p>
+      <h2>Perdeyi yalnızca satmıyor,<br><em>evinize göre</em> hazırlıyoruz</h2>
+      <p class="vurgu">Bir perde, odanın ışığını, sıcaklığını ve havasını değiştirir. Bu yüzden her işe bir kumaş seçiminden fazlası olarak bakıyoruz.</p>
+      <p>İstikbal Perde olarak Göktürk'teki mağazamızda sizi ağırlıyor, kumaşları ve sistemleri yakından görmenizi sağlıyoruz. Seçtiğiniz perde kendi atölyemizde, pencerenizin ölçüsüne göre üretiliyor.</p>
+      <p>Hazır ölçülerle yetinmiyoruz. Ölçüyü adresinizde kendimiz alıyor, odanın ışığına ve kullanımına göre en uygun kumaşı ve sistemi öneriyor, montajı da kendi ekibimizle yapıyoruz. Böylece ilk görüşmeden son vidaya kadar tek bir muhatabınız oluyor.</p>
+      <div class="degerler">
+        <div><b>Kendi üretimimiz</b><span>Ölçünüze özel dikim ve hazırlık</span></div>
+        <div><b>Yerinde ölçü</b><span>Pencerenizi görmeden öneri yapmıyoruz</span></div>
+        <div><b>Kendi montaj ekibimiz</b><span>Temiz ve özenli kurulum</span></div>
+        <div><b>Geniş seçenek</b><span>Tülden motorlu sistemlere kadar</span></div>
+      </div>
+      <div class="btnler" style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem">
+        <a href="#iletisim" class="btn btn-dolu">Mağazayı Ziyaret Edin</a>
+        <a href="https://wa.me/905323372902?text=Merhaba%2C%20%C3%B6l%C3%A7%C3%BC%20randevusu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-bos">Ölçü Randevusu</a>
+      </div>
     </div>
   </div>
 </section>
