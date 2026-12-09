@@ -4,6 +4,9 @@ Göktürk / Eyüpsultan'daki **İstikbal Perde** için hazırlanmış tek sayfal
 
 🔗 **Canlı site:** https://ayapydn.github.io/istikbal-perde/
 
+## Vitrin sayfası
+`vitrin.html` → renkli, slayt geçişli tanıtım sayfası (fon, tül, roma, zebra, plise/jaluzi, koleksiyon ve iletişim). Canlı: https://ayapydn.github.io/istikbal-perde/vitrin.html
+
 ## Özellikler
 - Logodan türetilen koyu kahve, altın ve krem renk paleti
 - Hizmetler (mağaza, üretim, ölçü, montaj) ve ürün kartları
@@ -15,6 +18,7 @@ Göktürk / Eyüpsultan'daki **İstikbal Perde** için hazırlanmış tek sayfal
 ## Klasör yapısı
 ```
 index.html      → sitenin tamamı
+vitrin.html     → slaytlı vitrin sayfası
 assets/         → logo, monogram ve site ikonu
 gorseller/      → ürün ve uygulama fotoğrafları (web için küçültülmüş)
 ```
