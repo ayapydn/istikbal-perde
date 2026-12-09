@@ -3,7 +3,6 @@
 Göktürk / Eyüpsultan'daki **İstikbal Perde** için hazırlanmış tek sayfalık tanıtım sitesi.
 
 🔗 **Canlı site:** https://ayapydn.github.io/istikbal-perde/
-✨ **Yeni deneysel site (perdesi açılan):** https://ayapydn.github.io/istikbal-perde/yeni/
 
 ## Özellikler
 - Logodan türetilen koyu kahve, altın ve krem renk paleti
@@ -16,7 +15,6 @@ Göktürk / Eyüpsultan'daki **İstikbal Perde** için hazırlanmış tek sayfal
 ## Klasör yapısı
 ```
 index.html      → sitenin tamamı
-yeni/           → kaydırdıkça perdesi açılan yeni site (aynı görselleri kullanır)
 assets/         → logo, monogram ve site ikonu
 gorseller/      → ürün ve uygulama fotoğrafları (web için küçültülmüş)
 ```
